@@ -1,0 +1,175 @@
+/* ===== Estilos do Supermercado Tudo Bom ===== */
+
+/* Variáveis de cor do tema (mude aqui para alterar o site todo) */
+:root {
+  --verde: #1b8a3f;
+  --verde-escuro: #136b30;
+  --amarelo: #f5b61c;
+  --fundo: #f6f8f6;
+  --texto: #243329;
+  --branco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Cabeçalho ===== */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--branco);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+}
+
+.marca-icone {
+  font-size: 1.6rem;
+}
+
+.marca-nome strong {
+  color: var(--verde);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--texto);
+  font-weight: 600;
+}
+
+.menu a:hover {
+  color: var(--verde);
+}
+
+/* ===== Botões ===== */
+.botao {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.botao-principal {
+  background: var(--verde);
+  color: var(--branco);
+}
+
+.botao-principal:hover {
+  background: var(--verde-escuro);
+  color: var(--branco);
+}
+
+.botao-secundario {
+  background: var(--amarelo);
+  color: var(--texto);
+}
+
+.botao-contorno {
+  padding: 8px 20px;
+  border: 2px solid var(--verde);
+  color: var(--verde);
+}
+
+/* ===== Hero (seção principal) ===== */
+.hero {
+  text-align: center;
+  padding: 80px 24px 56px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 16px;
+}
+
+.destaque {
+  color: var(--verde);
+}
+
+.subtitulo {
+  font-size: 1.15rem;
+  max-width: 560px;
+  margin: 0 auto 32px;
+  color: #51605a;
+}
+
+.acoes {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ===== Cartões de vantagens ===== */
+.vantagens {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 24px 32px 72px;
+}
+
+.cartao {
+  background: var(--branco);
+  border-radius: 16px;
+  padding: 28px 24px;
+  width: 260px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.cartao-icone {
+  font-size: 2.2rem;
+}
+
+.cartao h2 {
+  font-size: 1.15rem;
+  margin: 12px 0 8px;
+  color: var(--verde-escuro);
+}
+
+.cartao p {
+  font-size: 0.95rem;
+  color: #51605a;
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+  margin-top: auto;
+  text-align: center;
+  padding: 20px;
+  background: var(--verde-escuro);
+  color: var(--branco);
+  font-size: 0.9rem;
+}

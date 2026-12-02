@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #243329;
+  background: #f6f8f6;
+}
+
+header {
+  background: #1b8a3f;
+  color: white;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+button {
+  background: #f5b61c;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.aviso {
+  background: #fff3cd;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.mensagem {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: white;
+  border-left: 4px solid #1b8a3f;
+  padding: 12px;
+}
+
+.cartoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.cartoes article {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  flex: 1 1 200px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 400px;
+  margin-bottom: 24px;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Codificação de caracteres e responsividade -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Título exibido na aba do navegador e nos resultados de busca -->
+  <title>Supermercado Tudo Bom | Bem-vindo</title>
+
+  <!-- SEO básico -->
+  <meta name="description" content="Resumo claro e objetivo do conteúdo desta página em até ~155 caracteres." />
+  <meta name="author" content="Seu Nome ou Marca" />
+  <link rel="canonical" href="https://seusite.com.br/pagina-atual" />
+
+  <!-- Open Graph (prévia ao compartilhar no WhatsApp, LinkedIn, Facebook, etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nome do Site | Descrição Curta da Página" />
+  <meta property="og:description" content="Resumo claro e objetivo do conteúdo desta página." />
+  <meta property="og:url" content="https://seusite.com.br/pagina-atual" />
+  <meta property="og:image" content="https://seusite.com.br/imagens/compartilhamento.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Ícone da aba do navegador (favicon) -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <!-- Fontes e estilos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <!-- Cabeçalho com a marca do supermercado -->
+  <header class="topo">
+    <div class="marca">
+      <span class="marca-icone">🛒</span>
+      <span class="marca-nome">Supermercado <strong>Tudo Bom</strong></span>
+    </div>
+    <nav class="menu">
+      <a href="#vantagens">Vantagens</a>
+      <a href="#" class="botao botao-contorno">Entrar</a>
+    </nav>
+  </header>
+
+  <!-- Seção principal de boas-vindas -->
+  <main>
+    <section class="hero">
+      <h1>Bem-vindo ao <span class="destaque">Tudo Bom</span>!</h1>
+      <p class="subtitulo">
+        Faça suas compras online, acumule <strong>BomCoins</strong> a cada pedido
+        e troque por descontos exclusivos.
+      </p>
+      <div class="acoes">
+        <a href="#" class="botao botao-principal">Criar meu cartão</a>
+        <a href="#" class="botao botao-secundario">Ver produtos</a>
+      </div>
+    </section>
+
+    <!-- Cartões com as vantagens da loja -->
+    <section id="vantagens" class="vantagens">
+      <article class="cartao">
+        <span class="cartao-icone">🪙</span>
+        <h2>BomCoins</h2>
+        <p>Ganhe moedas a cada compra e troque por descontos no mercado.</p>
+      </article>
+      <article class="cartao">
+        <span class="cartao-icone">🚚</span>
+        <h2>Entrega rápida</h2>
+        <p>Receba suas compras em casa com agilidade e segurança.</p>
+      </article>
+      <article class="cartao">
+        <span class="cartao-icone">🥦</span>
+        <h2>Sempre fresquinho</h2>
+        <p>Hortifruti, padaria e açougue com qualidade todos os dias.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Supermercado Tudo Bom — Projeto Fullstack ADS IV</p>
+  </footer>
+</body>
+</html>
